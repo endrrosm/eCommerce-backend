@@ -8,5 +8,6 @@ public interface ReviewWithUser {
     String getComment();
     LocalDateTime getCreatedAt();
     String getFirstName();
-    String getLastName(); 
+    String getLastName();
+    Integer getPurchased();
 }
